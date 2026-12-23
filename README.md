@@ -1,59 +1,68 @@
-
 # MiniGPT From Scratch
 
-## Project Overview
-MiniGPT is a small character-level language model
-built from scratch using Python and PyTorch.
+A character-level GPT-style language model built using Python and PyTorch.
 
-It learns text patterns from the Tiny Shakespeare dataset
-and generates Shakespeare-style text.
+## Project Overview
+
+This project implements a Mini GPT language model from scratch, inspired by the Transformer architecture.
+
+It is trained on the Tiny Shakespeare dataset to learn character patterns and generate Shakespeare-style text.
+
+## Key Features
+
+- Character-level tokenization
+- Token and positional embeddings
+- Causal self-attention
+- Multi-head attention
+- Feed-forward neural network
+- Transformer blocks
+- Residual connections and Layer Normalization
+- Model training and validation
+- Text generation
+- Model checkpoint saving
 
 ## Technologies Used
+
 - Python
 - PyTorch
 - Google Colab
 - Tiny Shakespeare Dataset
 
-## Model Architecture
-- Character-level tokenization
-- Token Embeddings
-- Positional Embeddings
-- Multi-Head Self-Attention
-- Feed Forward Neural Network
-- Transformer Blocks
-- Layer Normalization
-- Dropout
-- Language Modeling Head
-
 ## Model Configuration
-- Vocabulary Size: 65
-- Embedding Dimension: 64
-- Attention Heads: 4
-- Transformer Blocks: 4
-- Block Size: 64
-- Total Parameters: 2,117,777
 
-## Training
-The model was trained for 1,000 iterations.
+| Parameter | Value |
+|---|---:|
+| Vocabulary Size | 65 |
+| Embedding Dimension | 64 |
+| Block Size | 64 |
+| Attention Heads | 4 |
+| Transformer Blocks | 4 |
+| Dropout | 0.1 |
+| Total Parameters | 2,117,777 |
 
-## Evaluation
-Validation Loss: 2.388
+## Training Results
 
-## Model Output
-The model generates text character by character
-based on a user-provided starting prompt.
+- Training completed successfully.
+- Validation Loss: 2.388
+- Generated Shakespeare-style text using the prompt `ROMEO:`.
 
-## Model File
-improved_minigpt.pth
+## Project Files
 
-## Limitations
-This is an educational experimental model.
-It does not generate consistently correct English
-or guarantee meaningful sentences.
+- `Mini_GPT_From_Scratch.ipynb` — Complete source code and training notebook.
+- `improved_minigpt.pth` — Trained model checkpoint.
+- `README.md` — Project documentation.
 
-## Learning Outcomes
-- Understanding Transformer architecture
-- Implementing self-attention
-- Training a language model
-- Evaluating model performance
-- Saving and loading model checkpoints
+## Future Improvements
+
+- Improve text generation quality.
+- Train with longer context sequences.
+- Build an interactive text-generation interface.
+- Experiment with model hyperparameters.
+
+## Author
+**Name:** Arvind Bhagat
+
+**GitHub:** [@arvindbhagat21](https://github.com/arvindbhagat21)
+**Arvind Bhagat**
+
+GitHub: [arvindbhagat21](https://github.com/arvindbhagat21)
