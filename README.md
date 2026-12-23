@@ -63,6 +63,6 @@ It is trained on the Tiny Shakespeare dataset to learn character patterns and ge
 
 **Name:** Arvind Bhagat
 
-**GitHub:** [@arvindbhagat21](https://github.com/arvindbhagat21)
+**GitHub:** (https://github.com/arvindbhagat21)
 
 GitHub: [arvindbhagat21](https://github.com/arvindbhagat21)
